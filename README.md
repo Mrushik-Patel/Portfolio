@@ -72,6 +72,9 @@ npm start
 
 ---
 
+<img width="1901" height="927" alt="image" src="https://github.com/user-attachments/assets/ebf8795d-d590-4f1b-8ab5-62d8f20038cd" />
+<img width="1902" height="929" alt="image" src="https://github.com/user-attachments/assets/da7726cb-4259-4507-9373-7eb60e0aa183" />
+
 ## ⭐ Show your support
 
 If you like this project, give it a ⭐ on GitHub!
