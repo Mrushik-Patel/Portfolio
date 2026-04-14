@@ -1,0 +1,165 @@
+.AB{
+    background-color: #1F2937;
+    padding-bottom: 5%;
+}
+.about {
+    text-align: center;
+    align-items: center;
+    padding-top: 3%;
+    padding-bottom: 5%;
+    color: white;
+}
+
+.about h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+        margin-block-start: 1.33em;
+    font-size: 39px;
+    margin-block-end: 0.5em;
+    color: white;
+}
+
+.about h5 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: rgba(233, 232, 232, 0.692);
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.aboutme .row {
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-around;
+    background-color: #1E293B;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.aboutme {
+    text-align: center;
+    align-items: center;
+    margin-left: 20%;
+    margin-right: 20%;
+    color: white;
+}
+
+.aboutme img {
+    width: 80%;
+    height: auto;
+    border-radius: 50%;
+    align-items: center;
+    text-align: center;
+}
+
+.aboutme .image {
+    padding-top: 10%;
+    background-color: #2563eb;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    width: 100%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.aboutme h4,
+p {
+    text-align: start;
+    padding-left: 5%;
+}
+
+.aboutme h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    margin-block-start: 1em;
+    margin-block-end: 0.0em;
+}
+
+.aboutme p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    color: rgba(233, 232, 232, 0.701);
+    line-height: 1.5;
+    padding-right: 10%;
+
+}
+
+.aboutme .btn {
+    display: block;
+    text-align: start;
+    margin-left: 5%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-left: 3%;
+    padding-right: 3%;
+    background-color: #1d4ed8;
+    border-radius: 22px;
+    border: none;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: large;
+    margin-bottom: 3%;
+}
+.aboutme a{
+    text-decoration: none;
+    touch-action: none;
+}
+
+@media screen and (max-width: 768px) {
+    .about h4 {
+        font-size: 35px;
+        padding-top: 1em;
+        margin-block-start: 0em;
+        margin-block-end: 0.5em;
+    }
+
+    .about h5 {
+
+        font-size: 18px;
+        color: rgba(233, 232, 232, 0.692);
+        padding-left: 10%;
+        padding-right: 10%;
+        padding-bottom: 3%;
+        margin-block-start: 0em;
+        margin-block-end: 0em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+    }
+
+    .aboutme {
+        width: 90%;
+        /* Take 90% of screen width */
+        margin: 0 auto;
+        /* Center the card */
+    }
+
+    .aboutme .row {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .aboutme img {
+        width: 70%;
+        height: auto;
+        padding-bottom: 1.5em;
+        border-radius: 50%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .aboutme .image {
+        border-top-right-radius: 20px;
+        border-bottom-left-radius: 0px;
+    }
+
+    .aboutme .btn {
+        align-items: center;
+        margin-bottom: 1.5em;
+    }
+}

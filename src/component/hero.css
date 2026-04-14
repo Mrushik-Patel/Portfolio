@@ -1,0 +1,165 @@
+.conatiner .Hero {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    color: white;
+}
+
+.Hero .row {
+    text-align: center;
+    align-items: center;
+    padding-top: 5%;
+    color: white;
+}
+
+.Hero h4 {
+    font-size: 45px;
+    font-family: 'Inter', sans-serif;
+}
+
+.Hero span {
+    color: #60a5fa;
+}
+
+.Hero h5 {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 200;
+    color: rgb(233, 232, 232);
+    padding-left: 28%;
+    padding-right: 28%;
+
+}
+
+.Hero button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    border-radius: 55px;
+    font-size: large;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    margin-right: 25px;
+}
+
+
+.Hero button:hover {
+    background-color: #1d4ed8;
+}
+
+.Hero .btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    border-radius: 55px;
+    font-size: large;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    margin-right: 25px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+
+.Hero button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Retain .Hero .btn:hover customized if user wanted, but merging previous hover for consistency */
+.Hero .btn:hover {
+    background-color: #1d4ed8;
+    color: white;
+    /* Ensure text stays white */
+    font-weight: 300;
+    /* Keep weight consistent or change if active effect desired */
+}
+
+.Hero .arrow-icon {
+    margin-top: 5%;
+    background-color: #1d4ed8;
+    padding-top: 0.8em;
+    padding-bottom: 0.8em;
+    padding-left: 1em;
+    padding-right: 1em;
+    border-radius: 50px;
+    animation: blinkMoveDown 1.5s infinite;
+}
+
+.arrow-icon {
+    color: white;
+
+}
+
+@keyframes blinkMoveDown {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(10px);
+        /* move down 10px */
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .Hero h4 {
+        font-size: 35px;
+    }
+
+    .Hero h5 {
+        font-family: 'Inter', sans-serif;
+        font-size: 18px;
+        line-height: 1.7;
+        font-weight: 200;
+        color: rgba(233, 232, 232, 0.707);
+        padding-left: 10%;
+        padding-right: 10%;
+
+    }
+
+    .bbt {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .Hero button,
+    .Hero .btn {
+        padding-top: 3%;
+        padding-bottom: 3%;
+        padding-left: 5%;
+        padding-right: 5%;
+        width: 45%;
+    }
+
+    /* Ensure generic links (if any others exist like social icons wrapped in a) don't break, 
+       but we want to exclude .btn from the 100% width rule below if possible, 
+       or just let the specific selector above win if it has enough specificity.
+       Actually, .Hero a matches .Hero .btn. We need to be careful. 
+       .Hero .btn (class selector) is more specific than .Hero a (tag selector), so it should win.
+    */
+
+    .Hero a:not(.btn) {
+        padding-top: 3%;
+        padding-bottom: 3%;
+        padding-left: 5%;
+        padding-right: 5%;
+        width: 100%;
+    }
+
+
+}

@@ -1,0 +1,110 @@
+body {
+    background: linear-gradient(to right, #111827, #1f2937);
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+ .col-4 h4 {
+        padding-left: 25px;
+    }
+
+.container .navbar {
+    padding-left: 1%;
+    padding-right: 1%;
+    color: white;
+
+
+}
+
+.navbar .row {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    color: white;
+
+}
+
+.navbar .col-4 {
+    font-size: 25px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}
+
+.navbar .col-8 ul {
+    display: flex;
+    padding-right: 2em;
+    gap: 30px;
+    color: white;
+    font-size: large;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+.navbar .col-8 ul li {
+    list-style: none;
+}
+
+.navbar .col-8 ul li a {
+    text-decoration: none;
+    color: rgb(233, 232, 232);
+}
+
+.navbar .col-8 ul li a:hover {
+    text-decoration: none;
+    color: #60a5fa;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: block;
+        margin-left: 10em;
+        padding-right: 1em;
+
+    }
+
+    .col-4 h4 {
+        padding-left: 13px;
+    }
+    .col-8 {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .menu.open {
+        display: flex;
+        margin-top: 10px;
+        position: absolute;
+        top: 10%;
+        background-color: #0f172a;
+        align-items: start;
+    }
+
+    .col-8 ul {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .col-8 ul li {
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        padding-left: 0px;
+    }
+}
+
+@media (max-width: 500px) {
+    .hamburger {
+        margin-left: auto;
+        padding-right: 0.5em;
+    }
+}

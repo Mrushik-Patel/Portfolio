@@ -1,0 +1,187 @@
+.skill {
+    /* margin-top: 1%; */
+    background-color: #1F2937;
+    padding-top: 3%;
+    padding-bottom: 5%;
+    color: white;
+}
+
+.skill .row .sk {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 39px;
+    margin-inline-start: 0em;
+    margin-inline-end: 0em;
+    margin-block-end: 0em;
+    text-align: center;
+    align-items: center;
+}
+
+.skill .row .my {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+                color: rgba(233, 232, 232, 0.707);
+    text-align: center;
+    align-items: center;
+    margin-inline-start: 0em;
+    margin-inline-end: 0em;
+    margin-block-end: 0em;
+}
+
+.front h4 {
+    font-size: 23px;
+    padding-top: 4%;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    align-items: center;
+}
+
+.cardd {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.cardd .col-3 {
+    gap: 10px;
+    background-color: #2d3748;
+    border-radius: 12px;
+    width: 100%;
+}
+
+.cardd h4 {
+    font-size: 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    padding-left: 2%;
+}
+
+.cardd h5 {
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: rgb(233, 232, 232);
+    padding-left: 2%;
+    padding-right: 2%;
+
+}
+
+.carddd {
+    display: flex;
+    justify-content: space-around;
+    margin-right: 2%;
+    gap: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    align-items: start;
+    text-align: start;
+
+}
+
+.carddd .col-3 {
+    gap: 10px;
+    width: 24%;
+    background-color: #2d3748;
+    border-radius: 12px;
+    height: 10rem;
+}
+.carddd .Hidden{
+    background: none;
+}
+
+.carddd h4 {
+    font-size: 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    padding-left: 2%;
+}
+
+.carddd h5 {
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    color: rgb(233, 232, 232);
+    padding-left: 2%;
+    padding-right: 2%;
+
+}
+
+@media screen and (max-width: 768px) {
+    .skill .row .sk {
+        font-size: 35px;
+        margin-inline-start: 0em;
+        margin-inline-end: 0em;
+        margin-block-end: 0em;
+    }
+
+    .skill .row .my {
+        font-size: 18px;
+        color: rgba(233, 232, 232, 0.707);
+        padding-left: 10%;
+        padding-right: 10%;
+
+    }
+
+    .cardd {
+        display: flex;
+        flex-direction: column;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .cardd h4 {
+        padding-left: 5%;
+        padding-top: 5%;
+        margin-inline-start: 0em;
+        margin-inline-end: 0em;
+        margin-block-end: 0em;
+        margin-block-start: 0em;
+    }
+
+    .cardd h5 {
+        padding-left: 5%;
+        color: rgba(233, 232, 232, 0.707);
+
+        padding-bottom: 1em;
+        margin-inline-start: 0em;
+        margin-inline-end: 0em;
+
+        margin-block-end: 1em;
+        margin-block-start: 1.2em;
+    }
+
+    .carddd {
+        display: flex;
+        flex-direction: column;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .carddd .col-3 {
+        width: auto;
+    }
+
+    .carddd h4 {
+        padding-left: 5%;
+        padding-top: 5%;
+        margin-inline-start: 0em;
+        margin-inline-end: 0em;
+        margin-block-end: 0em;
+        margin-block-start: 0em;
+    }
+
+    .carddd h5 {
+        padding-left: 5%;
+        color: rgba(233, 232, 232, 0.707);
+
+        padding-bottom: 1em;
+        margin-inline-start: 0em;
+        margin-inline-end: 0em;
+        margin-block-end: 1em;
+        margin-block-start: 1.2em;
+    }
+}

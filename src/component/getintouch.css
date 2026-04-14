@@ -1,0 +1,251 @@
+.get {
+    margin-top: 5%;
+    /* background-color: #1F2937; */
+    padding-top: 3%;
+    padding-bottom: 5%;
+    color: white;
+}
+
+.get h4 {
+    margin-block-start: 1.33em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    color: White;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 39px;
+    margin-block-end: 0.5em;
+}
+
+.get h5 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: rgba(233, 232, 232, 0.692);
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    text-align: center;
+}
+
+.get2 {
+    display: flex;
+    margin-top: 5%;
+    margin-left: 5%;
+    gap: 5%;
+    justify-content: center;
+}
+
+.itext {
+    display: flex;
+    padding-left: 2%;
+    padding-bottom: 2em;
+    padding-top: 1.5em;
+}
+
+.icn2 h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 5%;
+    padding-top: 0.2em;
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.icn2 p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: rgba(233, 232, 232, 0.692);
+    font-size: 17px;
+    padding-left: 0.8em;
+    margin-block-start: 0.4em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.icon {
+    background-color: #1E3A8A;
+    padding: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    color: #6ea7ff;
+}
+
+/* background-color: #374151; */
+
+/* background-color: #0f172a;
+    color: white; */
+.get2 .col-8 {
+    background-color: #374151;
+    border-radius: 10px;
+    padding: 2%;
+    margin-top: 2%;
+    width: 45%;
+    font-family: 'Inter', sans-serif;
+}
+
+.get2 .row {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inpt {
+    display: flex;
+    gap: 20px;
+}
+
+.inpt-gr {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.get2 input,
+.get2 textarea {
+    background-color: #1F2937;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.get2 button {
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-left: 3%;
+    padding-right: 3%;
+    width: 32%;
+    margin-left: 1%;
+    border-radius: 10px;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: large;
+    color: white;
+    background-color: #2b62f8;
+}
+
+.itext {
+    display: flex;
+    padding-left: 2%;
+}
+
+.icn2 h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    padding-left: 8%;
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.get2 .m {
+    padding-left: 1.2em;
+}
+
+.icn2 p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    color: rgba(233, 232, 232, 0.692);
+    font-size: 17px;
+    margin-block-start: 0.4em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .get h4 {
+        font-size: 35px;
+        padding-top: 1em;
+    }
+
+    .get h5 {
+        font-size: 18px;
+        color: rgba(233, 232, 232, 0.707);
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .get2 {
+        display: flex;
+        margin-top: 5%;
+        margin-left: 5%;
+        gap: 5%;
+        justify-content: start;
+    }
+
+    .icon {
+        font-size: 20px;
+        margin-top: 1px;
+        padding: 20px;
+    }
+
+    .itext {
+        display: flex;
+        padding-left: 2%;
+        padding-bottom: 2em;
+        padding-top: 1em;
+    }
+
+    .get2 {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .get2 .col-8 {
+        display: block;
+        width: auto;
+        padding: 6%;
+        margin-right: 2em;
+    }
+
+    .get2 .col-8 .row {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .inpt {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .get2 button {
+        width: 60%;
+        padding: 15px;
+    }
+}
+@media screen and (max-width: 850px) {
+
+    .get2 .col-8 .row {
+        display: flex;
+        flex-direction: column;
+    }
+    .get2{
+        display:flex;
+                flex-direction: column;
+
+    }
+     .get2 .col-8 {
+        display: block;
+        width: auto;
+        padding: 6%;
+        margin-right: 2em;
+    }
+
+}
